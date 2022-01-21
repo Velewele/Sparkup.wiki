@@ -1,0 +1,1 @@
+Cryptographic currency for the cryptofreak
